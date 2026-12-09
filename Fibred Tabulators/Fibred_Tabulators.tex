@@ -252,7 +252,7 @@ The notion of a double category generalizes that of a $2$-category. It can be th
 	A double category $\dcat{D}$ is a pseudo category in $\Cat$, it consists of the following diagram 
 	\begin{equation*}
 		\xymatrix{
-			\dcat{D}_2 \ar[r]^(.5){\odot} & \dcat{D}_1 \ar@<1ex>[r]^{s} \ar@<-1ex>[r]_{t} & \dcat{D}_0 \ar[l]|-{i}
+			\cat{D}_2 \ar[r]^(.5){\odot} & \cat{D}_1 \ar@<1ex>[r]^{s} \ar@<-1ex>[r]_{t} & \cat{D}_0 \ar[l]|-{i}
 		}
 	\end{equation*}
 	We call $\dcat{D}_0$ the category of objects and vertical arrows and $\dcat{D}_1$ the category of proarrows and cells:
@@ -333,7 +333,7 @@ We recall the notion of double limits \ie, limits in double categories introduce
 	A double category $\dcat{E}$ has \emph{vertical pullbacks} if the diagram
 	\begin{equation*}
 		\xymatrix{
-			\dcat{E}_2 \ar[r]^(.5){\odot} & \dcat{E}_1 \ar@<1ex>[r]^{s} \ar@<-1ex>[r]_{t} & \dcat{E}_0 \ar[l]|-{i}
+			\cat{E}_2 \ar[r]^(.5){\odot} & \cat{E}_1 \ar@<1ex>[r]^{s} \ar@<-1ex>[r]_{t} & \cat{E}_0 \ar[l]|-{i}
 		}
 	\end{equation*}
 	lies in $\mathbf{PBCat}$ the category of categories with pullbacks and pullback-preserving functors.
@@ -437,7 +437,7 @@ Similar to double categories, double fibrations generalise 2-fibrations. A doubl
 \end{example}
 
 \begin{example}[\cite{ElenaMesitiPronk}]
-	The image double functor $\funct{\textbf{Im}}{\cspan}{\mathbb{R}\text{el}}$ with $\funct{\text{Im}_0}{Set}{Set}$ and $\funct{\text{Im}_1}{\cspan_1}{\mathbb{R}\text{el}_1}$ sending a span $\hspan{A}{C}{B}{f}{g}$ to  the image of $C \xlongrightarrow{(f,g)} A \times B$ seen as a relation and a cell
+	The image double functor $\funct{\textbf{Im}}{\cspan}{\mathbb{R}\text{el}}$ with $\funct{\text{Im}_0}{\text{Set}}{\text{Set}}$ and $\funct{\text{Im}_1}{\cspan_1}{\mathbb{R}\text{el}_1}$ sending a span $\hspan{A}{C}{B}{f}{g}$ to  the image of $C \xlongrightarrow{(f,g)} A \times B$ seen as a relation and a cell
 	\begin{equation*}
 		\xymatrix{
 			A \ar[d]_u & C \ar[d]^s \ar[l]_f \ar[r]^g & B \ar[d]^v \\
@@ -454,6 +454,80 @@ Similar to double categories, double fibrations generalise 2-fibrations. A doubl
 	where $\funct{\tilde{s}}{\text{Im}(f,g)}{\text{Im}(l,k)}$ is the function mapping $(f(c),g(c))$ to $(l(s(c)), k(s(c)))$.
 \end{example}
 
+\begin{example}(Family Double Fibration)\label{FamFIb}
+	Let $\cat{C}$ be a small category. A pseudo double category $\mathbb{F}\textbf{am}(\cat{C})$ is defined as follows:
+	\begin{enumerate}
+		\item Objects: set-indexed families $\{C_i\}_{i \in I}$ of $\cat{C}$-objects \ie, functors $\mor{f}{I}{\cat{C}}$ with I viewed as a discrete category;
+		\item Arrows $ f \to g$: pairs $(h, \alpha)$ consisting of a set function $\mor{h}{I}{J}$ and a transformation
+		\begin{equation*}
+			\xymatrix@=1cm{
+				I \ar[rr]^{f} \ar[dr]_{h} \rrtwocell\omit{<3>\alpha} && \cat{C} \\
+				&J \ar[ru]_{g}
+			}
+		\end{equation*}
+		\item Proarrows: natural transformations of the form 
+		\begin{equation*}
+			\xymatrix@=1cm{
+				S  \ar[r]^{d_1} \ar[d]_{d_0}  \ar@{}[dr]|{\substack{\theta \\ \Rightarrow}}& Y \ar[d]^{g} \\
+				X \ar[r]_{f}& \cat{C}
+			}
+		\end{equation*}
+		where $\hspan{X}{S}{Y}{d_0}{d_1}$ is a span of sets;
+		\item Cells: a cell from 
+		\begin{equation*}
+			\vcenter{\vbox{\xymatrix{
+						S  \ar[r]^{d_1} \ar[d]_{d_0}  \ar@{}[dr]|{\substack{\theta \\ \Rightarrow}}& Y \ar[d]^{g} \\
+						X \ar[r]_{f}& \cat{C}
+			}}} \qquad \text{to} \qquad
+			\vcenter{\vbox{\xymatrix{
+						T  \ar[r]^{d_1} \ar[d]_{d_0}  \ar@{}[dr]|{\substack{\delta \\ \Rightarrow}}& W \ar[d]^{k} \\
+						Z \ar[r]_{h}& \cat{C}
+			}}}
+		\end{equation*}
+		is a morphism of spans 
+		\begin{equation*}
+			\xymatrix@=1cm{
+				X \ar[d]_p & S \ar[d]^q \ar[l]_{d_0} \ar[r]^{d_1} & Y \ar[d]^r \\
+				Z & T \ar[l]^{d_0} \ar[r]_{d_1} & W
+			}
+		\end{equation*}
+		together with cells
+		\begin{equation*}
+			\xymatrix@=1cm{
+				X \ar[rr]^{f} \ar[dr]_{p} \rrtwocell\omit{<3>\alpha} && \cat{C} && Y \ar[rr]^{g} \ar[dr]_{r}  \rrtwocell\omit{<3>\beta} && \cat{C}  \\
+				&Z \ar[ru]_{h}  &&&& W \ar[ru]_{h}
+			}
+		\end{equation*}
+		as the external source and target of the cell; satisfying
+		\begin{equation*}
+			\vcenter{\vbox{\xymatrix@=1cm{
+						&X \ar[d]^{p} & S \ar[l]_{d_0} \ar[r]^{d_1} \ar[d]^{q} & Y \ar[d]^{r} \\
+						X \ar[dr]_{f} \ar@{=}[ur] \ar@{}[r]|{\substack{\alpha \\ \Rightarrow}} & Z  \ar[d]^{h} & T \ar@{}[d]|{\delta} \ar[l]^{d_0} \ar[r]_{d_1} & W \ar[d]^{k}\\
+						& \cat{C} \ar@{=}[rr] && \cat{C}
+			}}} \quad = \quad
+			\vcenter{\vbox{\xymatrix@=1cm{
+						S \ar[r]^{d_1} \ar[dd]_{d_0} \ar@{}[ddr]|{\substack{\theta \\ \Rightarrow}} & Y \ar[dd]^{g} \ar[r]^{r} \ar@{}[ddr]|{\substack{\beta \\ \Rightarrow}} & W \ar[dd]^{k} \\
+						\\
+						X \ar[r]_f & \cat{C} \ar@{=}[r] & C
+			}}}
+		\end{equation*}
+		\ie, $(\beta * d_1)\theta = (\delta*q)(\alpha * d_0)$, equivalently
+		\begin{equation*}
+			\xymatrix@=1cm{
+				{} \ar[d]_{\alpha d_0{s}} \ar[r]^{\theta_s} \ar@{}[dr]|{\circlearrowleft} & {} \ar[d]^{\beta d_1{s}} \\
+				{} \ar[r]_{\delta q_s} & {}
+			}
+		\end{equation*}
+		commutes in $\cat{C}$. Futhermore, $\mathbb{F}\textbf{am}(\cat{C})$ is a pseudo double category, see \cite{Crutt} more details.
+		
+%		The composition of proarrows and cells is given by pullbacks and composition in $\cat{C}$. Internal composition is given by the composition of span morphisms and whisking 2-cells.
+	\end{enumerate}
+\end{example}
+
+The strict double functor $\mor{\prod}{\mathbb{F}\textbf{am}(\cat{C})}{\cspan}$ where $\prod_0$ is the ordinary family fibration and $\prod_1$ is the projection sending a proarrow to its underlying span and a cell to its underlying span morphism is a double fibration \cite[~Prop 2.27]{Crutt}.
+
+\vspace{1cm}
+
 We briefly describe change of base in a double fibration(on both levels of a double fibration).
 
 Given a double fibration $\dfib{P}{E}{B}$, for a vertical arrow $\mor{u}{I}{J}$ and a cell $\mor{\alpha}{N}{M}$ we have the reindexing functors
@@ -469,7 +543,7 @@ obtained in the usual fibrational sense such that the following diagram commutes
 \end{equation*}
 
 
-\subsection{Fibred double limits}
+\subsection{Fibred finite double limits}
 In section we shall describe finite fibred double limits. In particular, we describe fibred tabulators. 
 For the rest of this section, we fix $\dcat{B}$ a pseudo category internal in $\mathbf{PBCat}$ as in Definition \ref{vp.bs}. 
 
@@ -493,7 +567,7 @@ over the vertical globular cell
 		{} \ar[r]|-{\bullet}_M & {}
 	}
 \end{equation*}
-We shall refer to such cells as \emph{vertical cells}. $\compdfib{P}{E}{B}{1}$ has fibred terminals in the sense that for every $M \in \dcat{B}_1$ there is an object $1^{\bullet}_T \in \cat{P}_1(M)$ such that for every cell $\funct{\psi}{N}{M}$ and an object $X \in \cat{P}_1(N)$ there is a unique cell
+We shall refer to such cells as \emph{vertical cells}. $\compdfib{P}{E}{B}{1}$ has fibred terminal objects in the sense that for every $M \in \dcat{B}_1$ there is an object $1^{\bullet}_T \in \cat{P}_1(M)$ such that for every cell $\funct{\psi}{N}{M}$ and an object $X \in \cat{P}_1(N)$ there is a unique cell
 \begin{equation*}
 	\xymatrix{
 		A \ar[r]|-{\bullet}^{X} \ar[d]_{l} \ar@{}[dr]|{\tau} & B \ar[d]^{k} \\
@@ -503,7 +577,7 @@ We shall refer to such cells as \emph{vertical cells}. $\compdfib{P}{E}{B}{1}$ h
 over $\psi$.
 
 \begin{lemma}
-	Let $\dcat{B}$ have terminal objects. A double fibration $\dfib{P}{E}{B}$ has fibred terminals if and only if $\dcat{E}$ has terminals and $P_0$ and $P_1$ preserve terminal objects.
+	Let $\dcat{B}$ have terminal objects. A double fibration $\dfib{P}{E}{B}$ has fibred terminal objects if and only if $\dcat{E}$ has terminal objects and $P_0$ and $P_1$ preserve terminal objects.
 \end{lemma}
 
 %%In a double fibration $\dfib{P}{E}{B}$ the functor $\funct{i}{\cat{E}}{\cat{E}_1}$
@@ -619,7 +693,7 @@ over $\psi$.
 		\quad
 		\vcenter{\vbox{\xymatrix{
 					X \ar[d]_{x_{A}} \ar@{=}[r] \ar@{}[dr]|{\chi_{\mathbi{u}}} & X \ar[d]^{x_{A'}}	 \\
-					D \ar[d]_{f} \ar[r]|{\bullet}_{\mathbi{u}} \ar@{}[dr]|{\beta} & D' \ar[d]^{f'} \\
+					A \ar[d]_{f} \ar[r]|{\bullet}_{\mathbi{u}} \ar@{}[dr]|{\beta} & A' \ar[d]^{f'} \\
 					B \ar[r]|{\bullet}_{\mathbi{v}} & B'
 		}}}
 	\end{equation*}
@@ -873,38 +947,38 @@ We can use the above argument in the case of vertical pullbacks owing to the fac
 	\end{equation*}
 	be the vertical-cartesian factorization of $\phi$. Since every fibre has a tabulator, there is a vertical cell
 	\begin{equation*}
-		\xymatrix{
+		\xymatrix@=1cm{
 			C \ar@{=}[r] \ar[d]_{p^*} \ar@{}[dr]|{1_{p^*}} & C \ar[d]^{p^*} \\
 			Tu^* \ar@{=}[r] & Tu^*
 		}
 	\end{equation*}
 	with $\frac{1_{k^*}}{\delta} = \tau$ where $\delta$ is the tabulator over $E$. As illustrated in the following diagram
 	\begin{equation*}
-		\xymatrix{
+		\xymatrix@=1cm{
 			&& C \ar[ddrr]^{x_B} \ar[ddll]_{x_A} \ar[d]^{1_{k^*}} \\
 			&& Tu^* \ar[dll]^{\pi_A^*} \ar[drr]_{\pi_B^*} \ar[dd]|\hole_(.20){t}
 			\\
 			f^*A \ar[dd]_{\cleav{f}{A}}\ar[rrrr]|(.6){\bullet}_(.6){u^*} &&&& f^*B \ar[dd]^{\cleav{f}{B}}\\
-			&& Tu \ar[dll]_{\pi_A} \ar[drr]^{\pi_B} \\
+			&& Tu \ar[dll]_{\pi_A} \ar[drr]^{\pi_B} \ar@{}[d]|{\pi} \\
 			A \ar[rrrr]|{\bullet}_{u} &&&& B
 		}
 	\end{equation*}
 	the cell $1_k \colon 1^{\bullet}_{C} \longrightarrow 1^{\bullet}_{Tu}$ given by
 	\begin{equation*}
-		\vcenter{\vbox{\xymatrix{
+		\vcenter{\vbox{\xymatrix@=1cm{
 					C \ar[d]_{k} \ar@{=}[r] \ar@{}[dr]|{1_k} & C \ar[d]^{k}\\
 					Tu \ar@{=}[r] & Tu
 		}}}
 		\quad
 		=
 		\quad
-		\vcenter{\vbox{\xymatrix{
+		\vcenter{\vbox{\xymatrix@=1cm{
 					C \ar[d]_{k^*} \ar@{=}[r] \ar@{}[dr]|{1_{k^*}} & X \ar[d]^{k^*}\\
 					Tu^* \ar[d]_{t} \ar@{}[dr]|{\substack{1_t \\ \text{cart}}} \ar@{=}[r] \ & Tu^* \ar[d]^{t} \\
 					Tu \ar@{=}[r] & Tu
 		}}}
 	\end{equation*}
-	where the bottom cell on the right is cartesian over $1_f$, is the desired mediating cell. 
+	where the bottom cell on the right is cartesian over $1_f$, by Proposition \ref{cartabu} is the desired mediating cell. 
 %	If $\alpha ^ \prime = \frac{\omega^\prime}{\beta}$ with $\omega^\prime$ vertical,  it holds that $\omega^\prime = \omega$ as both are mediating cells to the tabulator over $v$ for the cone given by vertical arrows $x_A$ and $x_B$, therefore $\alpha^\prime = \alpha$.
 \end{proof}
 
@@ -937,7 +1011,11 @@ We can use the above argument in the case of vertical pullbacks owing to the fac
 \end{example}
 
 \begin{example}
-	The image double fibration $\textbf{Im}$ does not preserve tabulators, it is left adjoint to the inclusion double functor $\mathbb{R}\text{el} \hookrightarrow \cspan$. However, \textbf{Im} preserves identities and composition up to isomorphism\footnote{The adjunction is pseudo/lax}. Moreover, it preserves tabulators of proarrow idenitites.
+	The family double fibration $\mor{\prod}{\mathbb{F}\textbf{am}(\cat{C})}{\cspan}$ described in Example \ref{FamFIb}  preserves tabulators. A tabulator of a proarrow is given by the family $Tm = \mor{fd_0}{S}{\cat{C}}$ together with a cell $\pi$ with the identity span on $S$ and 
+\end{example}
+
+\begin{example}
+	The image double fibration $\textbf{Im}$ does not preserve tabulators, it is left adjoint to the inclusion double functor $\mathbb{R}\text{el} \hookrightarrow \cspan$. However, \textbf{Im} preserves identities and composition up to isomorphism\footnote{The adjunction is pseudo/lax, This is an example where a lax right adjoint preserves tabulators. However, it is not a double fibration.}. Moreover, it preserves tabulators of proarrow idenitites.
 \end{example} 
 
 \vspace{1cm}
