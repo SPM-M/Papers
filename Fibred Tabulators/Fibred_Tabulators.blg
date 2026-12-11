@@ -3,44 +3,44 @@ Capacity: max_strings=200000, hash_size=200000, hash_prime=170003
 The top-level auxiliary file: Fibred_Tabulators.aux
 The style file: siam.bst
 Database file #1: reference.bib
-You've used 11 entries,
+You've used 15 entries,
             2030 wiz_defined-function locations,
-            572 strings with 5205 characters,
-and the built_in function-call counts, 4026 in all, are:
-= -- 406
-> -- 141
+            597 strings with 5732 characters,
+and the built_in function-call counts, 5259 in all, are:
+= -- 535
+> -- 166
 < -- 0
-+ -- 58
-- -- 46
-* -- 284
-:= -- 592
-add.period$ -- 15
-call.type$ -- 11
-change.case$ -- 55
++ -- 70
+- -- 53
+* -- 366
+:= -- 773
+add.period$ -- 19
+call.type$ -- 15
+change.case$ -- 70
 chr.to.int$ -- 0
-cite$ -- 11
-duplicate$ -- 182
-empty$ -- 317
-format.name$ -- 46
-if$ -- 882
+cite$ -- 15
+duplicate$ -- 249
+empty$ -- 426
+format.name$ -- 53
+if$ -- 1157
 int.to.chr$ -- 0
-int.to.str$ -- 11
-missing$ -- 8
-newline$ -- 40
-num.names$ -- 22
-pop$ -- 61
+int.to.str$ -- 15
+missing$ -- 11
+newline$ -- 52
+num.names$ -- 29
+pop$ -- 75
 preamble$ -- 1
-purify$ -- 45
+purify$ -- 57
 quote$ -- 0
-skip$ -- 175
+skip$ -- 231
 stack$ -- 0
-substring$ -- 331
-swap$ -- 90
+substring$ -- 435
+swap$ -- 117
 text.length$ -- 0
 text.prefix$ -- 0
 top$ -- 0
-type$ -- 42
+type$ -- 58
 warning$ -- 0
-while$ -- 40
-width$ -- 13
-write$ -- 101
+while$ -- 56
+width$ -- 17
+write$ -- 138

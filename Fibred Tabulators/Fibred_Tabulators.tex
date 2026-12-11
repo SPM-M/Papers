@@ -39,8 +39,8 @@
 
 
 \begin{document}
-	\title{Fibred Tabulators} %%%%%%%%%%%%
-	\author[S.P Mthimkulu]{S.P Mthimkulu}
+	\title{Fibred Finite Double Limits of Double Fibrations} %%%%%%%%%%%%
+	\author[Siyabonga Mthimkhulu]{Siyabonga Mthimkhulu}
 	\date{\today}
 	\address{5 Melrose Road, Muizenberg, Cape Town, South Africa}
 	\email{siyam@aims.ac.za}
@@ -49,7 +49,7 @@
 
 \begin{abstract}
 	
-	This paper defines tabulators in strict double fibration (\ie, double fibrations of double categories with tabulators). Additionally, we give a Beck-Chevalley Condition for fibred tabulators. Moreover, we show that  fibred tabulators are characterized by a preservation property.
+	We define finite double limits of double fibrations \ie, fibrations of double categories. In particular, we define the notion of fibred tabulators (fibrations of double categories with tabulators). Furthermore, we show how the local structure builds the global one in this context. Lastly, we provide a characterization of fibred tabulators by preservation and give some examples. 
 \end{abstract}
 	
 \let\thefootnote\relax
@@ -58,7 +58,7 @@
 \bigskip
 
 \section*{Introduction}
-\lipsum[2][1-4]
+When B\'{e}nabou studied fibred categories, part of his philosophy was to develop category theory over a base category with pullbacks. The notion of \emph{fibred finite limits} extends that of finite limits in a category. In essence, fibred finite limits are finite limits in fibres (which are  subcategories of the total category). As the staple of fibred category theory, reindexing functors are required to be continuous. This property can be expressed using adjunctions in $\Fib$ (the 2-category of fibrations and cartesian functors) which are called \emph{fibred adjunctions} \cite{Her99}. It is well-known that fibred categories offer categorical semantics for dependent types, which is extensively studied in \cite{JacobsCLTT}. Among other applications, the relevance of fibrations to computer science can be found be in \cite{hermida1993fibrations, winskel1990compositional, mitchell1990type, Jac93}
 
 \section{Fibrations}
 
@@ -396,7 +396,7 @@ Although there is a 2-dimensional property of tabulators, it will play no role h
 	A double category $\dcat{D}$ has tabulators if and only if  the functor $\funct{i}{\cat{D}_0}{\cat{D}_1}$ has a right adjoint.
 \end{lemma}
 
-\begin{thm}\cite[$\S 6.4$ ibid]{LMP}
+\begin{thm}\cite[$\S 6.4$ \emph{ibid}]{LMP}
 	The double category $\dcat{D}$ has all small (resp. finite) double limits if and only if it has small (resp. finite) double products, double equalizers and tabulators.
 \end{thm}
 
@@ -495,7 +495,7 @@ Similar to double categories, double fibrations generalise 2-fibrations. A doubl
 		\begin{equation*}
 			\xymatrix@=1cm{
 				X \ar[rr]^{f} \ar[dr]_{p} \rrtwocell\omit{<3>\alpha} && \cat{C} && Y \ar[rr]^{g} \ar[dr]_{r}  \rrtwocell\omit{<3>\beta} && \cat{C}  \\
-				&Z \ar[ru]_{h}  &&&& W \ar[ru]_{h}
+				&Z \ar[ru]_{h}  &&&& W \ar[ru]_{k}
 			}
 		\end{equation*}
 		as the external source and target of the cell; satisfying
@@ -518,7 +518,7 @@ Similar to double categories, double fibrations generalise 2-fibrations. A doubl
 				{} \ar[r]_{\delta q_s} & {}
 			}
 		\end{equation*}
-		commutes in $\cat{C}$. Futhermore, $\mathbb{F}\textbf{am}(\cat{C})$ is a pseudo double category, see \cite{Crutt} more details.
+		commutes in $\cat{C}$. Futhermore, $\mathbb{F}\textbf{am}(\cat{C})$ is a pseudo double category, see \cite{Crutt}.
 		
 %		The composition of proarrows and cells is given by pullbacks and composition in $\cat{C}$. Internal composition is given by the composition of span morphisms and whisking 2-cells.
 	\end{enumerate}
@@ -526,7 +526,7 @@ Similar to double categories, double fibrations generalise 2-fibrations. A doubl
 
 The strict double functor $\mor{\prod}{\mathbb{F}\textbf{am}(\cat{C})}{\cspan}$ where $\prod_0$ is the ordinary family fibration and $\prod_1$ is the projection sending a proarrow to its underlying span and a cell to its underlying span morphism is a double fibration \cite[~Prop 2.27]{Crutt}.
 
-\vspace{1cm}
+\vspace{.5cm}
 
 We briefly describe change of base in a double fibration(on both levels of a double fibration).
 
@@ -704,7 +704,7 @@ over $\psi$.
 	 				A \ar[r]|{\bullet}_{\mathbi{u}} & A'		
 	 		}}} \quad = \quad
  			\vcenter{\vbox{\xymatrix{
- 					X \ar[d]_{x_{A}} \ar@{=}[r] \ar@{}[dr]|{\chi_{\mathbi{p}}} & X \ar[d]^{x_{A'}}	 \\
+ 					X \ar[d]_{x_{C}} \ar@{=}[r] \ar@{}[dr]|{\chi_{\mathbi{p}}} & X \ar[d]^{x_{C'}}	 \\
  					C \ar[d]_{k} \ar[r]|{\bullet}_{\mathbi{u}} \ar@{}[dr]|{\omega} & C' \ar[d]^{k'} \\
  					A \ar[r]|{\bullet}_{\mathbi{u}} & A'	
  			}}}
@@ -759,48 +759,48 @@ We can use the above argument in the case of vertical pullbacks owing to the fac
 	\begin{equation*}
 		\vcenter{\vbox{\xymatrix{
 					C \ar[d]_{c_K} \ar@{=}[r] \ar@{}[dr]|{\nu} & C \ar[d]^{c_{K^\prime}} \\
-					f^*K \ar[r]|{\bullet}^{\mathbi{b}^*} \ar[d]_{\cleav{f}{K}} \ar@{}[dr]|{\text{cart}} & g^*K^\prime \ar[d]^{\cleav{g}{K^\prime}} \\
+					f^*K \ar[r]|{\bullet}_{\mathbi{b}^*} \ar[d]_{\cleav{f}{K}} \ar@{}[dr]|{\text{cart}} & g^*K^\prime \ar[d]^{\cleav{g}{K^\prime}} \\
 					K \ar[r]|{\bullet}_{\mathbi{b}} & K^\prime
 		}}}
 		\qquad
 		\vcenter{\vbox{\xymatrix{
-					C \ar[d]_{c_K} \ar@{=}[r] \ar@{}[dr]|{\sigma} & C \ar[d]^{c_{K^\prime}} \\
-					f^*I \ar[r]|{\bullet}^{\mathbi{c}^*} \ar[d]_{\cleav{f}{I}} \ar@{}[dr]|{\text{cart}} & g^*I^\prime \ar[d]^{\cleav{g}{I^\prime}} \\
+					C \ar[d]_{\bar{c}_I} \ar@{=}[r] \ar@{}[dr]|{\sigma} & C \ar[d]^{\bar{c}_{I'}} \\
+					f^*I \ar[r]|{\bullet}_{\mathbi{c}^*} \ar[d]_{\cleav{f}{I}} \ar@{}[dr]|{\text{cart}} & g^*I^\prime \ar[d]^{\cleav{g}{I^\prime}} \\
 					I \ar[r]|{\bullet}_{\mathbi{c}} & I^\prime
 		}}}
 	\end{equation*}
 	be the vertical-cartesian factorizations of $\chi$ and $\alpha$ respectively. The image of $\clubsuit$ under change of base is also a pullback, there is a vertical cell 
 	\begin{equation*}
 		\xymatrix{
-			C \ar[d]_{\bar{c}} \ar@{=}[r] \ar@{}[dr]|{\mu} & C \ar[d]^{\bar{c'}} \\
+			C \ar[d]_{\bar{c}_L} \ar@{=}[r] \ar@{}[dr]|{\mu} & C \ar[d]^{\bar{c}_{L'}} \\
 			f^*L \ar[r]|{\bullet}_{\mathbi{a}^*} & g^*L^\prime
 		}
 	\end{equation*}
 	with 
 	\begin{equation*}
 		\vcenter{\vbox{\xymatrix{
-					C \ar[d]_{c_K} \ar@{=}[r] \ar@{}[dr]|{\nu} & C \ar[d]^{c_{K^\prime}} \\
+					C \ar[d]_{\bar{c}_K} \ar@{=}[r] \ar@{}[dr]|{\nu} & C \ar[d]^{\bar{c}_{K'}} \\
 					f^*K \ar[r]|{\bullet}_{\mathbi{b}^*} & g^*K^\prime 
 		}}}
 		\quad
 		=
 		\quad
 		\vcenter{\vbox{\xymatrix{
-					C \ar[d]_{\bar{c}} \ar@{=}[r] \ar@{}[dr]|{\mu} & C \ar[d]^{\bar{c'}} \\
+					C \ar[d]_{\bar{c}_L} \ar@{=}[r] \ar@{}[dr]|{\mu} & C \ar[d]^{\bar{c}_{L'}} \\
 					f^*L \ar[r]|{\bullet}_{\mathbi{a}^*} \ar[d]_{\dot{q}} \ar@{}[dr]|{\omega} & g^*L^\prime \ar[d]^{\dot{q}^\prime}\\
 					f^*K \ar[r]|{\bullet}_{\mathbi{b}^*} & g^*K^\prime 
 		}}} \quad ,\
 		\quad
 		\vcenter{\vbox{\xymatrix{
-					C \ar[d]_{c_K} \ar@{=}[r] \ar@{}[dr]|{\sigma} & C \ar[d]^{c_{K^\prime}} \\
+					C \ar[d]_{\bar{c}_I} \ar@{=}[r] \ar@{}[dr]|{\sigma} & C \ar[d]^{\bar{c}_{I'}} \\
 					f^*I \ar[r]|{\bullet}_{\mathbi{c}^*} & g^*I^\prime 
 		}}}
 		\quad
 		=
 		\quad
 		\vcenter{\vbox{\xymatrix{
-					C \ar[d]_{\bar{c}} \ar@{=}[r] \ar@{}[dr]|{\mu} & C \ar[d]^{\bar{c'}} \\
-					f^*L \ar[r]|{\bullet}_{\mathbi{a}^*} \ar[d]_{\dot{q}} \ar@{}[dr]|{\varsigma} & g^*L^\prime \ar[d]^{\dot{q}^\prime}\\
+					C \ar[d]_{\bar{c}_L} \ar@{=}[r] \ar@{}[dr]|{\mu} & C \ar[d]^{\bar{c}_{L'}} \\
+					f^*L \ar[r]|{\bullet}_{\mathbi{a}^*} \ar[d]_{\dot{v}} \ar@{}[dr]|{\varsigma} & g^*L^\prime \ar[d]^{\dot{v}^\prime}\\
 					f^*I \ar[r]|{\bullet}_{\mathbi{c}^*} & g^*I^\prime 
 		}}}.
 	\end{equation*}
@@ -868,7 +868,7 @@ We can use the above argument in the case of vertical pullbacks owing to the fac
 	are cartesian. The desired mediating cell is given by 
 	\begin{equation*}
 		\vcenter{\vbox{\xymatrix{
-					C \ar[d]_{c_K} \ar@{=}[r] \ar@{}[dr]|{\zeta} & C \ar[d]^{c_{K^\prime}} \\
+					C \ar[d]_{c_L} \ar@{=}[r] \ar@{}[dr]|{\zeta} & C \ar[d]^{c_{L^\prime}} \\
 					L \ar[r]|{\bullet}_{\mathbi{b}^*} & L^\prime 
 		}}}
 		\quad
@@ -888,7 +888,7 @@ We can use the above argument in the case of vertical pullbacks owing to the fac
 \end{thm}
 
 \begin{proof}
-	Tedious but straightfoward realization that the `if' part follows from using the vertical-cartesian factorization of cells forming a pullback cube and Theorem \ref{fibredvpullbacks}.
+	The `if' part follows from using the vertical-cartesian factorization of cells forming a pullback cube and Theorem \ref{fibredvpullbacks}.
 \end{proof}
 
 \begin{defn}
@@ -973,7 +973,7 @@ We can use the above argument in the case of vertical pullbacks owing to the fac
 		=
 		\quad
 		\vcenter{\vbox{\xymatrix@=1cm{
-					C \ar[d]_{k^*} \ar@{=}[r] \ar@{}[dr]|{1_{k^*}} & X \ar[d]^{k^*}\\
+					C \ar[d]_{k^*} \ar@{=}[r] \ar@{}[dr]|{1_{k^*}} & C \ar[d]^{k^*}\\
 					Tu^* \ar[d]_{t} \ar@{}[dr]|{\substack{1_t \\ \text{cart}}} \ar@{=}[r] \ & Tu^* \ar[d]^{t} \\
 					Tu \ar@{=}[r] & Tu
 		}}}
@@ -1011,14 +1011,40 @@ We can use the above argument in the case of vertical pullbacks owing to the fac
 \end{example}
 
 \begin{example}
-	The family double fibration $\mor{\prod}{\mathbb{F}\textbf{am}(\cat{C})}{\cspan}$ described in Example \ref{FamFIb}  preserves tabulators. A tabulator of a proarrow is given by the family $Tm = \mor{fd_0}{S}{\cat{C}}$ together with a cell $\pi$ with the identity span on $S$ and 
+	The family double fibration $\mor{\prod}{\mathbb{F}\textbf{am}(\cat{C})}{\cspan}$ described in Example \ref{FamFIb}  preserves tabulators. A tabulator of a proarrow $M$ is given by the proarrow $TM$ 
+	\begin{equation*}
+		\xymatrix@=1cm{
+			S \ar[d]_{id} \ar[r]^{id} \ar@{}[dr]|{\text{TM}} & S \ar[d]^{fd_o} \\
+			S \ar[r]_{fd_o} & \cat{C}
+		}
+	\end{equation*}
+	where $\hspan{S}{S}{S}{\text{id}}{\text{id}}$ is the identity span on $S$, together with a cell 
+	\begin{equation*}
+		\xymatrix{
+			TM \ar@{=}[r] \ar[d]_{\pi_A}  \ar@{}[dr]|{\pi}& TM \ar[d]^{\pi_B} \\
+			A \ar[r]|{\bullet}_{M} & B
+		}		
+	\end{equation*}
+	where the projections $\pi_A$ and $\pi_B$ given by the families $d_0$ and $d_1$ together with the cells
+	\begin{equation*}
+			\vcenter{\vbox{\xymatrix{
+						S \ar[dr]_{d_0} \ar[rr]^{fd_0} \rrtwocell\omit{<3>\text{id}} && \cat{C} \\
+						&X \ar[ur]_{f}
+			}}} \qquad 
+			\vcenter{\vbox{\xymatrix{
+						S \ar[dr]_{d_1} \ar[rr]^{fd_0} \rrtwocell\omit{<3>\theta} && \cat{C} \\
+						&Y \ar[ur]_{g}
+			}}}
+	\end{equation*}
+	respectively. It is straightforward check the universal property of the tabulator. 
+%	family $Tm = \mor{fd_0}{S}{\cat{C}}$ together with a cell $\pi$ with the identity span on $S$ and 
 \end{example}
 
 \begin{example}
 	The image double fibration $\textbf{Im}$ does not preserve tabulators, it is left adjoint to the inclusion double functor $\mathbb{R}\text{el} \hookrightarrow \cspan$. However, \textbf{Im} preserves identities and composition up to isomorphism\footnote{The adjunction is pseudo/lax, This is an example where a lax right adjoint preserves tabulators. However, it is not a double fibration.}. Moreover, it preserves tabulators of proarrow idenitites.
 \end{example} 
 
-\vspace{1cm}
+\vspace{.5cm}
 In general our double fibrations do not preserve tabulators. There is no straightforward way to characterize preservation property for fibred tabulators. We have the following restriced case
 \begin{thm}
 	Let $\dcat{B}$ be a double category with tabulators. A double fibration $\dfib{P}{E}{B}$ has fibred tabulators (of proarrow identities) if and only if $\dcat{E}$ has fibred tabulators (of proarrow identities) and $P$ preserves fibred tabulators (of proarrow identities).

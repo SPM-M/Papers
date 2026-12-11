@@ -28,9 +28,19 @@
 \newblock Proc. {Conf}. {Categor}. {Algebra}, {La} {Jolla} 1965, 21-83 (1966).,
   1966.
 
+\bibitem{hermida1993fibrations}
+{\sc C.~Hermida}, {\em Fibrations, logical predicates and related topics}, PhD
+  thesis, PhD thesis, University of Edinburgh, 1993. Tech. Report
+  ECS-LFCS-93-277~…, 1993.
+
 \bibitem{Her99}
-{\sc C.~Hermida}, {\em Some properties of {Fib} as a fibred
-  {{\(2\)}}-category}, J. Pure Appl. Algebra, 134 (1999), pp.~83--109.
+\leavevmode\vrule height 2pt depth -1.6pt width 23pt, {\em Some properties of
+  {Fib} as a fibred {{\(2\)}}-category}, J. Pure Appl. Algebra, 134 (1999),
+  pp.~83--109.
+
+\bibitem{Jac93}
+{\sc B.~Jacobs}, {\em Comprehension categories and the semantics of type
+  dependency}, Theor. Comput. Sci., 107 (1993), pp.~169--207.
 
 \bibitem{JacobsCLTT}
 {\sc B.~Jacobs}, {\em Categorical Logic and Type Theory}, vol.~141 of Studies
@@ -40,6 +50,10 @@
 {\sc N.~Martins-Ferreira}, {\em Pseudo-categories}, J. Homotopy Relat. Struct.,
   1 (2006), pp.~47--78.
 
+\bibitem{mitchell1990type}
+{\sc J.~C. Mitchell}, {\em Type systems for programming languages}, in Formal
+  Models and Semantics, Elsevier, 1990, pp.~365--458.
+
 \bibitem{RS}
 {\sc R.~Street}, {\em Limits indexed by category-valued 2-functors}, J. Pure
   Appl. Algebra, 8 (1976), pp.~149--181.
@@ -47,5 +61,9 @@
 \bibitem{TS}
 {\sc T.~Streicher}, {\em Fibered {Categories} a la {Jean} {Benabou}}.
 \newblock Preprint, {arXiv}:1801.02927 [math.{CT}] (2018), 2018.
+
+\bibitem{winskel1990compositional}
+{\sc G.~Winskel}, {\em A compositional proof system on a category of labelled
+  transition systems}, Information and Computation, 87 (1990), pp.~2--57.
 
 \end{thebibliography}
