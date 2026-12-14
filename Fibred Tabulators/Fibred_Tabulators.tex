@@ -57,15 +57,16 @@
 
 %\bigskipzbMATH07082237
 
+
 \section*{Introduction}
 When B\'{e}nabou studied fibred categories, part of his philosophy was to develop category theory over a base category with pullbacks. The notion of \emph{fibred finite limits} extends that of finite limits in a category. In essence, fibred finite limits are finite limits in fibres (which are  subcategories of the total category). As the staple of fibred category theory, reindexing functors are required to be continuous. This property can be expressed using adjunctions in $\Fib$ (the 2-category of fibrations and cartesian functors) which are called \emph{fibred adjunctions} \cite{Her99}. It is well-known that fibred categories offer categorical semantics for dependent types, which is extensively studied in \cite{JacobsCLTT}. Among other applications, the relevance of fibrations to computer science can be found be in \cite{hermida1993fibrations, winskel1990compositional, mitchell1990type, Jac93}
 
 \vspace{.5cm}
-Double categories were introduced in \cite{Ehresmann} as internal categories in $\Cat$. These structures can be thought of as categories formed of two different categories in which composition of morphisms is weaker in one direction and strict in the other direction. It is well-known that double categories generalize 2-categories. In fact, a 2-category is a special kind of double category. In particular, for a double category $\dcat{D}$ there is a horizontal bicategory $\cat{H}(\dcat{D})$ in which the every vertical arrow is trivial and a vertical 2-category $\cat{V}(\dcat{D})$ in which the horizontal arrows are trivial. Furthermore, given a double functor $P$ there is a corresponding 2-functor   $\cat{V}(P)$ and pseudo functor $\cat{H}(P)$. On the other hand, any 2-functor $\cat{F}$ induces a strict double functor $\dcat{Q}(\cat{F})$, this is known as the quintets construction. Hence, there is a natural passage between the two different setups. One of the advantages of working with double categories is that we can characterize limits for 2-categories \ie, 2-limits. In various instances, the universal property of 2-limits is expressed by some isomorphism between hom-categories. It is shown in \cite{ClingMoser} that the equivalence between limits in ordinary category theory and terminal objects in the slice category of cones does not extend to 2-categories. Despite this `shortcoming', \cite{GrandisBook,LMP} show that double categories allows such a criterion. As a matter of fact, they show that the limit of a 2-functor $\cat{F}$ is a double terminal object in the double category of cones over the corresponding double functor $\dcat{H}(\cat{F})$.
+Double categories were introduced in \cite{Ehresmann} as internal categories in $\Cat$. These structures can be thought of as categories formed by two different categories in which composition of morphisms is weaker in one direction and strict in the other direction. It is well-known that double categories generalize 2-categories. In fact, a 2-category is a special kind of double category. In particular, for a double category $\dcat{D}$ there is a horizontal bicategory $\cat{H}(\dcat{D})$ in which the every vertical arrow is trivial and a vertical 2-category $\cat{V}(\dcat{D})$ in which the horizontal arrows are trivial. Furthermore, given a double functor $P$ there is a corresponding 2-functor   $\cat{V}(P)$ and pseudo functor $\cat{H}(P)$. On the other hand, any 2-functor $\cat{F}$ induces a strict double functor $\dcat{Q}(\cat{F})$, this is known as the quintets construction. Hence, there is a natural passage between the two different setups. One of the advantages of working with double categories is that we can characterize limits for 2-categories \ie, 2-limits. In various instances, the universal property of 2-limits is expressed by some isomorphism between hom-categories. It is shown in \cite{ClingMoser} that the equivalence between limits in ordinary category theory and terminal objects in the slice category of cones does not extend to 2-categories. Despite this `shortcoming', \cite{GrandisBook,LMP} show that double categories allows such a criterion. As a matter of fact, they show that the limit of a 2-functor $\cat{F}$ is a double terminal object in the double category of cones over the corresponding double functor $\dcat{H}(\cat{F})$.
 
 \vspace{.5cm}
  
- The notion of a fibred double category was recently introduced by \cite{Crutt} as a type of internal fibration. However, as it mentioned, the paper does not give a general definition of a fibred double categories. Likewise, a fibred double category is an internal pseudo category object in $\Fib$. We shall consider double fibred categories given by strict double functors between pseudo double categories. Additionally, when the base of our double fibration has vertical pullbacks, it is in the sense of \cite{SpanDPP}. This paper aims to contribute to the theory of fibred double categories. We do not consider applications. However, it is evident from \cite{DavidMyers} that fibred double categories are useful dynamical systems in representing system structures. \\
+ The notion of a fibred double category was recently introduced by \cite{Crutt} as a type of internal fibration. However, as it mentioned, the paper does not give a general definition of a fibred double category. Likewise, a fibred double category is an internal pseudo category object in $\Fib$. We shall consider double fibred categories given by strict double functors between pseudo double categories. Additionally, when the base of our double fibration has vertical pullbacks, it is in the sense of \cite{SpanDPP}. This paper aims to contribute to the theory of fibred double categories. We do not consider applications. However, it is evident from \cite{DavidMyers} that fibred double categories are useful dynamical systems in representing system structures. \\
  The paper is laid out as follows:
  
  \begin{enumerate}[$\bullet$]
@@ -73,6 +74,8 @@ Double categories were introduced in \cite{Ehresmann} as internal categories in 
  	\item In Section 3, we define finite double limits  of a double fibration and characterize them by preservation property. Lastly, we give examples of double fibrations that have finite double limits. 
 
  \end{enumerate}
+ \vspace{.5cm}
+ \textbf{Acknowledgments.} I would like to thank my PhD advisors Graham Manuell, Peter Faul, and David Holgate for careful readings on the drafts of this paper. A special thanks to Claudio Hermida, Bob Par\'{e} and Nathanael Arkor for helpful discussions on the subjects involved.
 
 \section{Fibrations}
 
@@ -151,13 +154,13 @@ There are two $2$-functors $\mathsf{Arr}^l(\cat{K}) \to \cat{K}$. Moreover, $\ma
 In \cite{TS} fibred finite limits are given in terms of terminal objects and pullbacks. Furthermore, \cite{JacobsCLTT} captures the notion of fibred terminal objects in $\mathbf{Fib}$ using fibred adjunctions. 
 
 \begin{defn}
-	A fibration $\fib$ has fibred terminal objects if every fibre $P(I)$ has a terminal object $\ter{I}$ and they are preserved by cartesianness.
+	A fibration $\fib$ has a terminal object if every fibre $P(I)$ has a terminal object $\mathbf{1}_I$ and they are preserved by reindexing functors.
 \end{defn}
 
 In $\slicec{\cat{B}}$, the category of fibrations over $\cat{B}$, a fibration $P$ has fibred terminals if the fibred functor $\mor{F}{P}{id_B}$ has a right adjoint. Moreover, this property is characterized by preservation as follows.
 
 \begin{lemma}\label{fibredterminals}
-	Let $\cat{B}$ be a category with a terminal object $\ter{B}$. Then $\fib$ has fibred terminals if and only if $\cat{E}$ has a terminal $1_\cat{E}$ and $P(\ter{E})$ is a terminal in $\cat{B}$.
+	Let $\cat{B}$ be a category with a terminal object $\ter{B}$. Then $\fib$ has a terminal object if and only if $\cat{E}$ has a terminal $1_\cat{E}$ and $P(\ter{E})$ is a terminal in $\cat{B}$.
 \end{lemma}
 
 \begin{proof}(Sketch)
@@ -176,7 +179,7 @@ In $\slicec{\cat{B}}$, the category of fibrations over $\cat{B}$, a fibration $P
 Futhermore, we have the following theorem
 
 \begin{thm}
-	If $\cat{B}$ has a terminal object $\ter{B}$ and $\fib$ is a fibration, the following are equivalent
+	If $\cat{B}$ has a terminal object $\ter{B}$ and $\fib$ is a fibration, then the following are equivalent
 	\begin{enumerate}
 		\item $P$ has a terminal object in $\slicec{\cat{B}}$. \\
 		\item  $P$ has a terminal object in $\Fib$.
@@ -213,7 +216,7 @@ Futhermore, we have the following theorem
 \end{lemma}
 
 \begin{defn}
-	A fibration $\fib$ has fibred pullbacks if every fibre has pullbacks and they are preserved by cartesianness.
+	A fibration $\fib$ has pullbacks if every fibre has pullbacks and they are preserved by reindexing functors.
 \end{defn}
 
 \begin{lemma}
