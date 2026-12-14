@@ -11,6 +11,10 @@
 \newblock B{\'e}nabou, {Jean} et al., {Reports} of the {Midwest} {Category}
   {Seminar}. {Lect}. {Notes} {Math}. 47, 1-77 (1967)., 1967.
 
+\bibitem{ClingMoser}
+{\sc T.~Clingman and L.~Moser}, {\em 2-limits and 2-terminal objects are too
+  different}, Appl. Categ. Struct., 30 (2022), pp.~1283--1304.
+
 \bibitem{Crutt}
 {\sc G.~S.~H. Cruttwell, M.~J. Lambert, D.~A. Pronk, and M.~Szyld}, {\em Double
   fibrations}, Theory Appl. Categ., 38 (2022), pp.~Paper No. 35, 1326--1394.
@@ -18,6 +22,14 @@
 \bibitem{SpanDPP}
 {\sc R.~Dawson, R.~Par\'e, and D.~Pronk}, {\em The span construction}, Theory
   Appl. Categ., 24 (2010), pp.~No. 13, 302--377.
+
+\bibitem{Ehresmann}
+{\sc C.~Ehresmann}, {\em Cat\'egories structur\'ees}, Ann. Sci. \'Ecole Norm.
+  Sup. (3), 80 (1963), pp.~349--426.
+
+\bibitem{GrandisBook}
+{\sc M.~Grandis}, {\em Higher dimensional categories. {From} double to multiple
+  categories}, Hackensack, NJ: World Scientific, 2020.
 
 \bibitem{LMP}
 {\sc M.~Grandis and R.~Par{\'e}}, {\em Limits in double categories}, Cah.
@@ -53,6 +65,12 @@
 \bibitem{mitchell1990type}
 {\sc J.~C. Mitchell}, {\em Type systems for programming languages}, in Formal
   Models and Semantics, Elsevier, 1990, pp.~365--458.
+
+\bibitem{DavidMyers}
+{\sc D.~J. Myers}, {\em Double categories of open dynamical systems (extended
+  abstract)}, in Proceedings of the 3rd annual international applied category
+  theory conference 2020, ACT 2020, Cambridge, USA, July 6--10, 2020, Waterloo:
+  Open Publishing Association (OPA), 2021, pp.~154--167.
 
 \bibitem{RS}
 {\sc R.~Street}, {\em Limits indexed by category-valued 2-functors}, J. Pure

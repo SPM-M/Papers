@@ -3,44 +3,49 @@ Capacity: max_strings=200000, hash_size=200000, hash_prime=170003
 The top-level auxiliary file: Fibred_Tabulators.aux
 The style file: siam.bst
 Database file #1: reference.bib
-You've used 15 entries,
+Repeated entry---line 294 of file reference.bib
+ : @article {Ehresmann
+ :                    ,
+I'm skipping whatever remains of this entry
+You've used 19 entries,
             2030 wiz_defined-function locations,
-            597 strings with 5732 characters,
-and the built_in function-call counts, 5259 in all, are:
-= -- 535
-> -- 166
+            627 strings with 6393 characters,
+and the built_in function-call counts, 6668 in all, are:
+= -- 678
+> -- 200
 < -- 0
-+ -- 70
-- -- 53
-* -- 366
-:= -- 773
-add.period$ -- 19
-call.type$ -- 15
-change.case$ -- 70
++ -- 84
+- -- 63
+* -- 458
+:= -- 973
+add.period$ -- 23
+call.type$ -- 19
+change.case$ -- 86
 chr.to.int$ -- 0
-cite$ -- 15
-duplicate$ -- 249
-empty$ -- 426
-format.name$ -- 53
-if$ -- 1157
+cite$ -- 19
+duplicate$ -- 326
+empty$ -- 552
+format.name$ -- 63
+if$ -- 1476
 int.to.chr$ -- 0
-int.to.str$ -- 15
-missing$ -- 11
-newline$ -- 52
-num.names$ -- 29
-pop$ -- 75
+int.to.str$ -- 19
+missing$ -- 16
+newline$ -- 64
+num.names$ -- 37
+pop$ -- 95
 preamble$ -- 1
-purify$ -- 57
+purify$ -- 70
 quote$ -- 0
-skip$ -- 231
+skip$ -- 296
 stack$ -- 0
-substring$ -- 435
-swap$ -- 117
+substring$ -- 559
+swap$ -- 151
 text.length$ -- 0
 text.prefix$ -- 0
 top$ -- 0
-type$ -- 58
+type$ -- 72
 warning$ -- 0
-while$ -- 56
-width$ -- 17
-write$ -- 138
+while$ -- 73
+width$ -- 21
+write$ -- 174
+(There was 1 error message)

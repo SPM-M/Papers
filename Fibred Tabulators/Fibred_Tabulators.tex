@@ -39,7 +39,7 @@
 
 
 \begin{document}
-	\title{Fibred Finite Double Limits of Double Fibrations} %%%%%%%%%%%%
+	\title{Finite Double Limits of Double Fibrations} %%%%%%%%%%%%
 	\author[Siyabonga Mthimkhulu]{Siyabonga Mthimkhulu}
 	\date{\today}
 	\address{5 Melrose Road, Muizenberg, Cape Town, South Africa}
@@ -55,14 +55,28 @@
 \let\thefootnote\relax
 \footnotetext{MSC2020: Primary 00A05, Secondary 00A66.} %%%%%%%%%%
 
-\bigskip
+%\bigskipzbMATH07082237
 
 \section*{Introduction}
 When B\'{e}nabou studied fibred categories, part of his philosophy was to develop category theory over a base category with pullbacks. The notion of \emph{fibred finite limits} extends that of finite limits in a category. In essence, fibred finite limits are finite limits in fibres (which are  subcategories of the total category). As the staple of fibred category theory, reindexing functors are required to be continuous. This property can be expressed using adjunctions in $\Fib$ (the 2-category of fibrations and cartesian functors) which are called \emph{fibred adjunctions} \cite{Her99}. It is well-known that fibred categories offer categorical semantics for dependent types, which is extensively studied in \cite{JacobsCLTT}. Among other applications, the relevance of fibrations to computer science can be found be in \cite{hermida1993fibrations, winskel1990compositional, mitchell1990type, Jac93}
 
+\vspace{.5cm}
+Double categories were introduced in \cite{Ehresmann} as internal categories in $\Cat$. These structures can be thought of as categories formed of two different categories in which composition of morphisms is weaker in one direction and strict in the other direction. It is well-known that double categories generalize 2-categories. In fact, a 2-category is a special kind of double category. In particular, for a double category $\dcat{D}$ there is a horizontal bicategory $\cat{H}(\dcat{D})$ in which the every vertical arrow is trivial and a vertical 2-category $\cat{V}(\dcat{D})$ in which the horizontal arrows are trivial. Furthermore, given a double functor $P$ there is a corresponding 2-functor   $\cat{V}(P)$ and pseudo functor $\cat{H}(P)$. On the other hand, any 2-functor $\cat{F}$ induces a strict double functor $\dcat{Q}(\cat{F})$, this is known as the quintets construction. Hence, there is a natural passage between the two different setups. One of the advantages of working with double categories is that we can characterize limits for 2-categories \ie, 2-limits. In various instances, the universal property of 2-limits is expressed by some isomorphism between hom-categories. It is shown in \cite{ClingMoser} that the equivalence between limits in ordinary category theory and terminal objects in the slice category of cones does not extend to 2-categories. Despite this `shortcoming', \cite{GrandisBook,LMP} show that double categories allows such a criterion. As a matter of fact, they show that the limit of a 2-functor $\cat{F}$ is a double terminal object in the double category of cones over the corresponding double functor $\dcat{H}(\cat{F})$.
+
+\vspace{.5cm}
+ 
+ The notion of a fibred double category was recently introduced by \cite{Crutt} as a type of internal fibration. However, as it mentioned, the paper does not give a general definition of a fibred double categories. Likewise, a fibred double category is an internal pseudo category object in $\Fib$. We shall consider double fibred categories given by strict double functors between pseudo double categories. Additionally, when the base of our double fibration has vertical pullbacks, it is in the sense of \cite{SpanDPP}. This paper aims to contribute to the theory of fibred double categories. We do not consider applications. However, it is evident from \cite{DavidMyers} that fibred double categories are useful dynamical systems in representing system structures. \\
+ The paper is laid out as follows:
+ 
+ \begin{enumerate}[$\bullet$]
+ 	\item Sections 1 and 2 recalls facts about fibred category theory and double categories. The standard material for fibred categories is due to Grothendieck and B\'{e}nabou. Finite limits in double category are described in terms of terminal objects, and pullbacks and tabulators.
+ 	\item In Section 3, we define finite double limits  of a double fibration and characterize them by preservation property. Lastly, we give examples of double fibrations that have finite double limits. 
+
+ \end{enumerate}
+
 \section{Fibrations}
 
-In this section we recall some basic facts about fibrations and their examples.
+In this section we recall some basic facts about fibrations and their examples. 
 
 \begin{defn}
 	Let $\fib$ be a functor. A morphism $\mor{f}{X}{Y}$ in $\cat{E}$ is \emph{cartesian} over $\mor{u}{I}{J}$ \ie, $P(f) = u$ if for any $\mor{v}{K}{I}$ in $\cat{B}$ and $\mor{h}{Z}{Y}$ over $u \comp v$ there is a unique morphism $\mor{g}{Z}{X}$ over $v$ with $h = f \comp g$.
@@ -548,10 +562,10 @@ In section we shall describe finite fibred double limits. In particular, we desc
 For the rest of this section, we fix $\dcat{B}$ a pseudo category internal in $\mathbf{PBCat}$ as in Definition \ref{vp.bs}. 
 
 \begin{defn}
-	A double fibration $\dfib{P}{E}{B}$ has fibred terminal objects if every fibre of $\cat{P}_0$ and $\cat{P}_1$ has a terminal object and these are preserved by reindexing functors respectively. 
+	A double fibration $\dfib{P}{E}{B}$ has terminal objects if every fibre of $\cat{P}_0$ and $\cat{P}_1$ has a terminal object and these are preserved by reindexing functors respectively. 
 \end{defn}
 
-$\cat{P}_0$ is an ordinary fibration with fibred terminals. Let $M \in \dcat{D}_1$ be an object, the fibre $\cat{P}_1(M)$ over $M$ consists of proarrows $A$ such that $\cat{P}_1{A} = M$ and cells 
+$\cat{P}_0$ is an ordinary fibration with terminal objects. Let $M \in \dcat{D}_1$ be an object, the fibre $\cat{P}_1(M)$ over $M$ consists of proarrows $A$ such that $\cat{P}_1{A} = M$ and cells 
 \begin{equation*}
 	\xymatrix{
 		{} \ar[r]|-{\bullet}^{A} \ar[d]_{f} \ar@{}[dr]|{\alpha} & {} \ar[d]^{g} \\
@@ -576,8 +590,8 @@ We shall refer to such cells as \emph{vertical cells}. $\compdfib{P}{E}{B}{1}$ h
 \end{equation*}
 over $\psi$.
 
-\begin{lemma}
-	Let $\dcat{B}$ have terminal objects. A double fibration $\dfib{P}{E}{B}$ has fibred terminal objects if and only if $\dcat{E}$ has terminal objects and $P_0$ and $P_1$ preserve terminal objects.
+\begin{lemma}\label{fibreddoubleterminal}
+	Let $\dcat{B}$ have terminal objects. A double fibration $\dfib{P}{E}{B}$ has terminal objects if and only if $\dcat{E}$ has terminal objects and $P_0$ and $P_1$ preserve terminal objects.
 \end{lemma}
 
 %%In a double fibration $\dfib{P}{E}{B}$ the functor $\funct{i}{\cat{E}}{\cat{E}_1}$
@@ -715,7 +729,7 @@ over $\psi$.
 We can use the above argument in the case of vertical pullbacks owing to the fact that the functor $\mor{i}{\cat{E}_0}{\cat{E}_1}$ is a cartesian functor.
 
 \begin{thm}\label{fibredvpullbacks}
-	If $\dfib{P}{E}{B}$ is a double fibration with  fibred pullbacks, then every pullback in some fibre is  a pullback in $\dcat{E}$.
+	If $\dfib{P}{E}{B}$ is a double fibration with pullbacks, then every pullback in some fibre is  a pullback in $\dcat{E}$.
 \end{thm}
 \begin{proof}
 	Clearly, this is true for $\cat{P}_0$. To show this for $\cat{P}_1$ let 
@@ -883,8 +897,8 @@ We can use the above argument in the case of vertical pullbacks owing to the fac
 	For any other cell $\zeta' = \frac{\delta'}{\varrho}$. It follows that $\delta' = \delta$ as both mediating arrows to the pullback under change of base for the cone given by vertical cells into $f^*i$ and $g^*j$. Thus we get that $\zeta = \zeta'$.
 \end{proof}
 
-\begin{thm}
-	A double fibration $\dfib{P}{E}{B}$ has fibred pullbacks if and only if $\dcat{E}$ has and $P$ preserves pullbacks.
+\begin{thm}\label{fibreddoublepbs}
+	A double fibration $\dfib{P}{E}{B}$ has  pullbacks if and only if $\dcat{E}$ has and $P$ preserves pullbacks.
 \end{thm}
 
 \begin{proof}
@@ -892,11 +906,11 @@ We can use the above argument in the case of vertical pullbacks owing to the fac
 \end{proof}
 
 \begin{defn}
-	A double fibration $\dfib{P}{E}{B}$ has fibred tabulators if every fibre of $\cat{P}_1(M)$ has tabulators.
+	A double fibration $\dfib{P}{E}{B}$ has tabulators if every fibre of $\cat{P}_1(M)$ has tabulators.
 \end{defn}
 
 \begin{prop}\label{cartabu}
-	For a double fibration $\dfib{P}{E}{B}$ with fibred tabulators, cartesian lifts of proarrow identities $1^{\bullet}_X$ can always be reduced to tabulators of proarrow identities.
+	For a double fibration $\dfib{P}{E}{B}$ with tabulators, cartesian lifts of proarrow identities $1^{\bullet}_X$ can always be reduced to tabulators of proarrow identities.
 \end{prop}
 
 \begin{lemma}\label{fibred tabulators}
@@ -1046,8 +1060,8 @@ We can use the above argument in the case of vertical pullbacks owing to the fac
 
 \vspace{.5cm}
 In general our double fibrations do not preserve tabulators. There is no straightforward way to characterize preservation property for fibred tabulators. We have the following restriced case
-\begin{thm}
-	Let $\dcat{B}$ be a double category with tabulators. A double fibration $\dfib{P}{E}{B}$ has fibred tabulators (of proarrow identities) if and only if $\dcat{E}$ has fibred tabulators (of proarrow identities) and $P$ preserves fibred tabulators (of proarrow identities).
+\begin{thm}\label{tabulators}
+	Let $\dcat{B}$ be a double category with tabulators. A double fibration $\dfib{P}{E}{B}$ has  tabulators (of proarrow identities) if and only if $\dcat{E}$ has tabulators (of proarrow identities) and $P$ preserves tabulators (of proarrow identities).
 \end{thm}
 
 \begin{proof}
@@ -1060,6 +1074,13 @@ In general our double fibrations do not preserve tabulators. There is no straigh
 		}
 	\end{equation*}
 	where the top cell is a tabulator in some fibre. Then the top cell is a tabulator in $\dcat{E}$ by Lemma \ref{fibred tabulators}. The bottom square is a tabulator by Proposition \ref{cartabu}. It's a straightforward verification that the vertical composite is a tabulator in $\dcat{E}$ over a tabulator in $\dcat{B}$. Thus, $\dcat{E}$ has fibred tabulators (of proarrow identities) and $P$ preserves them.
+\end{proof}
+Consequently, we have the following theorem
+\begin{thm}\label{finitedoublelimits}
+	For a pseduo double category $\dcat{B}$ with finite double limits, a double fibration $\dfib{P}{E}{B}$ has finite double limits if and only if $\dcat{E}$ has finite double limits and $P$ preserves finite double limits.
+\end{thm}
+\begin{proof}
+	Immediate from Lemma \ref{fibreddoubleterminal}, Theorem \ref{fibreddoublepbs}, and Theorem \ref{tabulators}.
 \end{proof}
 \bibliographystyle{siam}
 \bibliography{reference}
